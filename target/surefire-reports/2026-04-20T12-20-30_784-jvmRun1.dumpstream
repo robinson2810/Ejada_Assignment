@@ -1,0 +1,6 @@
+# Created at 2026-04-20T12:20:32.674
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream 'Error occurred during initialization of VM'.
+
+# Created at 2026-04-20T12:20:32.679
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream 'agent library failed to init: instrument'.
+

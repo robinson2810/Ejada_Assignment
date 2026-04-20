@@ -1,0 +1,4 @@
+com\ejada\apitests\SimpleBooksApiTest.class
+com\ejada\stepdefs\OrderSteps.class
+com\ejada\stepdefs\LoginSteps.class
+com\ejada\runners\TestRunner.class
